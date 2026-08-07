@@ -1,7 +1,11 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
         x=str(x)
-        if x==x[::-1]:
-            return True
+        p=""
+        for i in x:
+            p=i+p
+
+        if p==x:
+            return True 
         else:
             return False
