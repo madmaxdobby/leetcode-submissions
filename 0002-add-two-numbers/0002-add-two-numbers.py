@@ -15,10 +15,10 @@ class Solution:
 
             total=v1+v2+carry
 
-            digit=total%10
+            
             carry=total//10
 
-            current.next=ListNode(digit)
+            current.next=ListNode(total%10)
             current=current.next
 
             if l1:
