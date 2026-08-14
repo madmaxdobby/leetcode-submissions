@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0238-product-of-array-except-self](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
 ## Binary Search
 |  |
@@ -46,9 +47,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0125-valid-palindrome) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
