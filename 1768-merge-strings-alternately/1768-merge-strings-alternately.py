@@ -1,12 +1,11 @@
 class Solution:
     def mergeAlternately(self, word1: str, word2: str) -> str:
-        s=""
+        s=[]
         for i ,j in zip(word1,word2):
-            s+=i+j
+            s.append(i)
+            s.append(j)
 
-        if len(word1)<len(word2):
-            s=s+word2[len(word1):]
-        else:
-            s=s+word1[len(word2):]
-        return s
+        s.append(word1[len(word2):])
+        s.append(word2[len(word1):])
+        return "".join(s)
             
