@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## String
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [0875-koko-eating-bananas](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0875-koko-eating-bananas) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0392-is-subsequence) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1768-merge-strings-alternately) |
 ## Prefix Sum
 |  |
@@ -133,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
+## Sorting
+|  |
+| ------- |
+| [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 <!---LeetCode Topics End-->
