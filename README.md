@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2540-minimum-common-value](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2540-minimum-common-value) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3120-count-the-number-of-special-characters-i) |
 ## String
 |  |
@@ -73,12 +74,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2540-minimum-common-value](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2540-minimum-common-value) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Binary Search
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0875-koko-eating-bananas](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0875-koko-eating-bananas) |
+| [2540-minimum-common-value](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2540-minimum-common-value) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -100,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0392-is-subsequence) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1768-merge-strings-alternately) |
+| [2540-minimum-common-value](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2540-minimum-common-value) |
 ## Prefix Sum
 |  |
 | ------- |
