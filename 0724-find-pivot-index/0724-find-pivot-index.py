@@ -6,8 +6,6 @@ class Solution:
             prefixSum[i+1]=prefixSum[i]+nums[i]
 
         for i in range(n):
-            left=prefixSum[i]
-            right=prefixSum[-1]-prefixSum[i+1]
-            if left==right:
+            if prefixSum[i]==prefixSum[-1]-prefixSum[i+1]:
                 return i
         return -1
