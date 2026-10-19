@@ -2,8 +2,7 @@ class Solution:
     def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:
         ans=[]
         for i in nums1:
-            index=nums2.index(i)
-            for j in nums2[index:]:
+            for j in nums2[nums2.index(i):]:
                 if i<j:
                     ans.append(j)
                     break
