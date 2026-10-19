@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
+| [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [1207-unique-number-of-occurrences](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1207-unique-number-of-occurrences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0334-increasing-triplet-subsequence) |
+| [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0724-find-pivot-index) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0856-score-of-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0856-score-of-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
@@ -212,4 +215,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2352-equal-row-and-column-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
