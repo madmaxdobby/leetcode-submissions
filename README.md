@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0334-increasing-triplet-subsequence) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0724-find-pivot-index) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0739-daily-temperatures) |
 ## Database
 |  |
