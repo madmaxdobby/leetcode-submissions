@@ -3,7 +3,7 @@ class Solution:
         stack=[]
         operators={"-","/","*","+"}
         for i in tokens:
-            if stack and i in operators:
+            if i in operators:
                 num1=int(stack.pop())
                 num2=int(stack.pop())
                 if i=="+":
@@ -15,7 +15,7 @@ class Solution:
                 elif i=="/":
                     stack.append(int(num2/num1))
 
-            if i not in operators:
+            else:
                 stack.append(i)
             
             
