@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [2352-equal-row-and-column-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
