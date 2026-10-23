@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1108-defanging-an-ip-address) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1528-shuffle-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1528-shuffle-string) |
 | [1544-make-the-string-great](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1544-make-the-string-great) |
 | [1768-merge-strings-alternately](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1768-merge-strings-alternately) |
 | [1871-jump-game-vii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1871-jump-game-vii) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1528-shuffle-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1528-shuffle-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
