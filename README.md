@@ -252,4 +252,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0181-employees-earning-more-than-their-managers) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
