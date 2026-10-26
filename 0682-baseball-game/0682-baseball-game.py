@@ -12,7 +12,6 @@ class Solution:
                 stack.append(stack[-2]+stack[-1])
             else:
                 stack.append(int(i))
-            print(stack)
         
-        return sum(stack) if len(stack)!=0 else 0
+        return sum(stack)
 
