@@ -2,13 +2,13 @@ class Solution:
     def scoreOfParentheses(self, s: str) -> int:
         stack=[0]
         for i in s:
-            if i=="(":
+            if i =="(":
                 stack.append(0)
             else:
-                inner=stack.pop()
-                if inner==0:
+                pre=stack.pop()
+                if pre==0:
                     score=1
                 else:
-                    score=2*inner
+                    score=pre*2
                 stack[-1]+=score
-        return stack[0]
+        return stack[-1]
