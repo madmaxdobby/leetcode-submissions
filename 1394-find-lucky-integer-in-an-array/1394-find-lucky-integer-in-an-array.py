@@ -7,8 +7,6 @@ class Solution:
         lucky=-1
         for i in hashmap.keys():
             if i==hashmap[i] and lucky<i:
-                lucky=i
-            
-          
+                lucky=i    
         return lucky
             
