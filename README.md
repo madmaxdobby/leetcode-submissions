@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0875-koko-eating-bananas) |
+| [0896-monotonic-array](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0896-monotonic-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1207-unique-number-of-occurrences) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1394-find-lucky-integer-in-an-array) |
