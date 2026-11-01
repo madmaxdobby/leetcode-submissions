@@ -1,12 +1,20 @@
 class Solution:
     def isMonotonic(self, nums: list[int]) -> bool:
-        asc=sorted(nums)
-        des=sorted(nums,reverse=True)
-        
+        def desc(nums):
+            pre=float("INF")
+            for i in nums:
+                if i>pre:
+                    return False
+                pre=i
+            return  True
+        def asc(nums):
+            pre=-float("INF")
+            for i in nums:
+                if i<pre:
+                    return False
+                pre=i
+            return True
 
-        if des==nums:
-            return True
-        elif asc==nums:
-            return True
-        else:
-            return False
+        return (asc(nums) or desc(nums))
+
+       
