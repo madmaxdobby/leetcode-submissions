@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0268-missing-number) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
+| [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0706-design-hashmap) |
 | [0771-jewels-and-stones](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1189-maximum-number-of-balloons) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0237-delete-node-in-a-linked-list) |
+| [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0682-baseball-game) |
+| [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0735-asteroid-collision) |
@@ -312,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0155-min-stack) |
+| [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0706-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0933-number-of-recent-calls) |
 ## Queue
@@ -337,5 +341,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
