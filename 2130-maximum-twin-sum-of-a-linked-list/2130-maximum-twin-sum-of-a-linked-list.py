@@ -6,22 +6,22 @@
 class Solution:
     def pairSum(self, head: ListNode | None) -> int:
         slow,fast=head,head
-        max_val=0
+
         while fast and fast.next:
-            fast=fast.next.next
             slow=slow.next
-        
+            fast=fast.next.next
         pre=None
         while slow:
             next_node=slow.next
             slow.next=pre
             pre=slow
             slow=next_node
-
+        maxVal=0
         while pre:
-            max_val=max(max_val,pre.val+head.val)
-            pre=pre.next
+            maxVal=max(maxVal,pre.val+head.val)
             head=head.next
+            pre=pre.next
 
-        return max_val
+        return maxVal
         
+
