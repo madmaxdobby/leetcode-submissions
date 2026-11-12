@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
 | [0649-dota2-senate](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0649-dota2-senate) |
 | [0771-jewels-and-stones](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0771-jewels-and-stones) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0334-increasing-triplet-subsequence) |
+| [0402-remove-k-digits](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0649-dota2-senate) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0682-baseball-game) |
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0739-daily-temperatures) |
