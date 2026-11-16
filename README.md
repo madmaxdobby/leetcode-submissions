@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0303-range-sum-query-immutable) |
 | [0334-increasing-triplet-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0334-increasing-triplet-subsequence) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0155-min-stack) |
+| [0303-range-sum-query-immutable](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0901-online-stock-span) |
