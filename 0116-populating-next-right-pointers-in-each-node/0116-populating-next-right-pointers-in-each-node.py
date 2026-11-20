@@ -13,24 +13,16 @@ class Solution:
         if root is None:
             return root
         q=deque([root])
-        ans=deque()
         while q:
-            s=len(q)
-            level=[]
-            for _ in range(s):
+            size=len(q)
+            pre=None
+            for _ in range(size):
                 node=q.popleft()
-                level.append(node)
+                if pre:
+                    pre.next=node
+                pre=node
                 if node.left:
                     q.append(node.left)
                     q.append(node.right)
-            level.append(None)
-
-            for i in range(len(level)-1):
-                level[i].next=level[i+1]
+            pre.next=None
         return root
-
-                    
-
-
-
-        
