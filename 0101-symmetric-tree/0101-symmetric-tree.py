@@ -13,8 +13,8 @@ class Solution:
         q=deque([root.left,root.right])
 
         while  q:
-            if len(q)<2:
-                return False
+            # if len(q)<2:
+            #     return False # this condition is not need as we always append 2 nodes at a time
             a=q.popleft()
             b=q.popleft()
             if a.val !=b.val:
