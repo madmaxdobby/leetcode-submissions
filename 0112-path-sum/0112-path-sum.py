@@ -10,14 +10,13 @@ class Solution:
             return False
         q=deque([(root,root.val)])
         while q:
-            node,curr_sum=q.popleft()
-            if not node.left and not node.right:
-                if curr_sum==targetSum:
-                    return True
+            node,curr=q.popleft()
+            if not node.left and not node.right and curr==targetSum:
+                return True
             if node.left:
-                q.append((node.left,curr_sum+node.left.val))
+                q.append((node.left,curr+node.left.val))
             if node.right:
-                q.append((node.right,curr_sum+node.right.val))
-        return False
-       
+                q.append((node.right,curr+node.right.val))
 
+        return False
+                
