@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
+| [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
 | [0392-is-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0392-is-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0301-remove-invalid-parentheses) |
 | [1971-find-if-path-exists-in-graph](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
@@ -472,4 +475,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0301-remove-invalid-parentheses) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
