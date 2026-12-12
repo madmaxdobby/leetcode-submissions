@@ -1,24 +1,13 @@
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
-        max_product=float("-inf")
-        nums.sort()
-        i=0
-        j=len(nums)-1
-        while i<j:
-            product=nums[i]*nums[j]
-            if product>0:
-                product*=pow(10,5)
-            else:
-                product*=pow(-10,5)
-            if abs(nums[i])>abs(nums[j]):
-                j-=1
-            elif abs(nums[i])<abs(nums[j]):
-                i+=1
-            else:
-                i+=1
-                j-=1
-            max_product=max(product,max_product)
-
-        return max_product
-            
+        a,b=0,0
+        max_product=0
+        for i in nums:
+            if a<=abs(i) and b<abs(i):
+                b=a
+                a=abs(i)
+            elif b<abs(i):
+                b=abs(i)
+            max_product=max(max_product,a*b)
+        return max_product*10**5
             
