@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0649-dota2-senate) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
