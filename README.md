@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1768-merge-strings-alternately) |
+| [1844-replace-all-digits-with-characters](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1871-jump-game-vii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1871-jump-game-vii) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
