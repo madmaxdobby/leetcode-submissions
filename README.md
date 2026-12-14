@@ -425,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0993-cousins-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -444,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0301-remove-invalid-parentheses) |
+| [0404-sum-of-left-leaves](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0993-cousins-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -469,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0993-cousins-in-binary-tree) |
 ## Binary Tree
@@ -485,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0226-invert-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0993-cousins-in-binary-tree) |
 ## Backtracking
