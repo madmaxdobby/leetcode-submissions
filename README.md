@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0268-missing-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
