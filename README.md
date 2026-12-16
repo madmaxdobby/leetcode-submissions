@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0151-reverse-words-in-a-string) |
 | [0301-remove-invalid-parentheses](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0301-remove-invalid-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0402-remove-k-digits) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0649-dota2-senate](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -403,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1189-maximum-number-of-balloons) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1748-sum-of-unique-elements) |
