@@ -1,12 +1,9 @@
 class Solution:
     def firstUniqChar(self, s: str) -> int:
-        d={}
-        for i in range(len(s)):
-            if s[i] not in d:
-                d[s[i]]=[1,i]
-            else:
-                d[s[i]][0]=d[s[i]][0]+1
+        d=dict.fromkeys(set(s),0)
         for i in s:
-            if d[i][0]==1:
-                return d[i][1]
+            d[i]=d.get(i)+1
+        for i in range(len(s)):
+            if d[s[i]]==1:
+                return i
         return -1
