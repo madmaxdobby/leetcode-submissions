@@ -4,9 +4,8 @@ class Solution:
             s=0
             n=nums[i]
             while n>0:
-                digit=n%10
-                s+=digit
-                n=n // 10 
+                s+=n%10
+                n//=10
             if i==s:
                 return i
         return -1
