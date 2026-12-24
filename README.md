@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0409-longest-palindrome) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0706-design-hashmap) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0414-third-maximum-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
