@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3360-stone-removal-game](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3894-traffic-signal-color) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2352-equal-row-and-column-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2390-removing-stars-from-a-string) |
+| [3360-stone-removal-game](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/madmaxdobby/leetcode-submissions/tree/master/3894-traffic-signal-color) |
