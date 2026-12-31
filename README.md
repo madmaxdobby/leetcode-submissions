@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0279-perfect-squares) |
 | [0342-power-of-four](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0342-power-of-four) |
+| [0628-maximum-product-of-three-numbers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0605-can-place-flowers) |
+| [0628-maximum-product-of-three-numbers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0705-design-hashset) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0414-third-maximum-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/madmaxdobby/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/madmaxdobby/leetcode-submissions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/madmaxdobby/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
